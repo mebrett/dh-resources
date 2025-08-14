@@ -7,7 +7,7 @@ The following are some transformations and mini workflows that I have found help
 ### Project Creation
 
 1. Uncheck the Enums sheet - you won't need these columns in the OpenRefine project. However, you might want to have it available to refer to when changing fields which use them.
-2. Modify the project name at least slightly to help distinguish the final spreadsheet you export from the one you have downloaded.
+2. Modify the project name at least slightly to help distinguish the final spreadsheet you export from the one you have downloaded. A good practice is to put the date in the name (in YYYYMMDD format)
 
 ### Project start
 
